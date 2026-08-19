@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Akash Deshmane - Portfolio. Computer Science undergraduate specializing in Full-Stack Web Development.">
+    <title>Akash Deshmane | Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-brand">AD</a>
+            <div class="nav-links">
+                <a href="#summary">Summary</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#certifications">Certifications</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <svg id="sun-icon" style="display:none;" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="section hero">
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <h1 class="hero-title">Akash Deshmane</h1>
+                    <p class="hero-subtitle">Full-Stack Web Developer & Computer Science Student</p>
+                    <div class="contact-links">
+                        <a href="mailto:akashdeshmane447@gmail.com" class="contact-link" title="Email" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            akashdeshmane447@gmail.com
+                        </a>
+                        <a href="tel:+918857017280" class="contact-link" title="Phone" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            +91 8857017280
+                        </a>
+                        <a href="https://linkedin.com/in/akash-deshmane-06796a31b" class="contact-link" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            LinkedIn
+                        </a>
+                        <a href="https://github.com/Akash-Deshmane" class="contact-link" title="GitHub" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="summary" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Summary</h2>
+                <div class="card">
+                    <p class="summary-text">
+                        Computer Science undergraduate specializing in Full-Stack Web Development with hands-on experience building scalable, database-driven web applications and RESTful APIs. Proficient in the MERN stack, with expertise in React, Node.js, Express.js, MongoDB, JWT authentication, and responsive UI development. Experienced in designing secure multi-role systems, implementing CRUD operations, optimizing database performance, and integrating third-party APIs. Strong foundation in software architecture, API development, and Git-based version control, with a focus on building reliable and user-centric web solutions.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Languages</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">C++</span>
+                            <span class="skill-tag">JavaScript (ES6+)</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Backend & APIs</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Express.js</span>
+                            <span class="skill-tag">RESTful APIs</span>
+                            <span class="skill-tag">JWT Authentication</span>
+                            <span class="skill-tag">Multer</span>
+                            <span class="skill-tag">Telegram MTProto API</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>AI, Cloud & Data</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Machine Learning</span>
+                            <span class="skill-tag">Gemini AI</span>
+                            <span class="skill-tag">Oracle Cloud (OCI)</span>
+                            <span class="skill-tag">Power BI</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Databases</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Firebase Firestore</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Tools & Platforms</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Postman</span>
+                            <span class="skill-tag">Linux/Bash</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-list">
+                    
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3 class="project-title">TeleSwift <span class="project-subtitle">– AI-Powered Social Dashboard</span></h3>
+                            <span class="project-date">Mar 2025</span>
+                        </div>
+                        <ul class="project-details">
+                            <li>Built an AI-powered Telegram dashboard that summarizes hundreds of unread messages into concise, actionable insights, reducing information overload.</li>
+                            <li>Implemented password-less Telegram OTP authentication, live chat feeds, AI summaries, and direct group replies through a unified web interface.</li>
+                            <li>Developed the Node.js backend with Telegram MTProto session management and integrated Gemini AI for fast, large-context summarization.</li>
+                            <li>Used Firebase Firestore for real-time data synchronization and Git for version control and collaborative development.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <strong>Tech Stack:</strong> React.js, Node.js, Firebase Firestore, Gemini AI, Telegram MTProto API, Git
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3 class="project-title">GrievanceHub <span class="project-subtitle">– Campus Query & Resolution System</span></h3>
+                            <span class="project-date">Feb 2026</span>
+                        </div>
+                        <ul class="project-details">
+                            <li>Developed a centralized digital grievance redressal platform to streamline complaint management, enabling transparent, real-time status tracking for students and administrative staff.</li>
+                            <li>Engineered a multi-role portal for Students, Department Admins, and Super Admins with JWT authentication, image attachment handling via Multer, priority-based complaint routing, and interactive complaint history dashboards.</li>
+                            <li>Architected a responsive, component-driven frontend using React and Tailwind CSS with a custom 3-mode theme system (Light, Dark, OLED Night), ensuring accessibility and a consistent user experience across devices.</li>
+                            <li>Implemented structured RESTful APIs to decouple frontend and backend services, while managing source code and version control using Git and GitHub for scalable future development.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <strong>Tech Stack:</strong> MongoDB, Express.js, React (Vite), Node.js, Tailwind CSS, JWT, Multer, REST APIs, Git, GitHub
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3 class="project-title">Tech Forum Web Application <span class="project-subtitle">– Community Q&A Platform</span></h3>
+                            <span class="project-date">Oct 2025</span>
+                        </div>
+                        <ul class="project-details">
+                            <li>Architected a RESTful backend using Node.js and Express.js to manage user profiles, nested post threads, and community replies.</li>
+                            <li>Implemented JWT authentication and MongoDB indexing, maintaining sub-100ms database response times.</li>
+                            <li>Built and validated CRUD endpoints using Postman to ensure high API reliability and strict schema validation.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <strong>Tech Stack:</strong> Node.js, Express.js, MongoDB, JWT, REST APIs, Postman, Git, GitHub
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="education-list">
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="education-header">
+                                <h3 class="institution-name">KIT's College of Engineering</h3>
+                                <span class="location">Kolhapur, India</span>
+                            </div>
+                            <div class="education-details">
+                                <p class="degree">Bachelor of Technology in Computer Science & Engineering</p>
+                                <span class="duration">2023 – 2027</span>
+                            </div>
+                            <p class="grade">CGPA: 7.73 / 10</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="education-header">
+                                <h3 class="institution-name">G.S.G. College</h3>
+                                <span class="location">Umarkhed, India</span>
+                            </div>
+                            <div class="education-details">
+                                <p class="degree">Class 12th (HSC)</p>
+                                <span class="duration">2021 – 2022</span>
+                            </div>
+                            <p class="grade">Percentage: 55.67%</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="education-header">
+                                <h3 class="institution-name">Z.P. Boys High School</h3>
+                                <span class="location">Umarkhed, India</span>
+                            </div>
+                            <div class="education-details">
+                                <p class="degree">Class 10th (SSC)</p>
+                                <span class="duration">2019 – 2020</span>
+                            </div>
+                            <p class="grade">Percentage: 77.60%</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="section reveal">
+            <div class="container">
+                <h2 class="section-title">Certifications</h2>
+                <ul class="cert-list">
+                    <li class="cert-item">
+                        <strong>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</strong> – Oracle University <span class="cert-date">(Sep 2025 – Sep 2027)</span>
+                    </li>
+                    <li class="cert-item">
+                        <strong>Machine Learning for Cyber Security Bootcamp</strong> – C-DAC Hyderabad / FutureSkills PRIME <span class="cert-date">(Oct 2025)</span> – <em>Grade A (89/100)</em>
+                    </li>
+                    <li class="cert-item">
+                        <strong>Gemini Certified Student</strong> – Google for Education <span class="cert-date">(Nov 2025 – Nov 2028)</span>
+                    </li>
+                    <li class="cert-item">
+                        <strong>Getting Started with Artificial Intelligence</strong> – IBM SkillsBuild <span class="cert-date">(Jul 2026)</span>
+                    </li>
+                    <li class="cert-item">
+                        <strong>Oracle Cloud Infrastructure 2025 Certified Foundations Associate</strong> – Oracle University <span class="cert-date">(Oct 2025 – Oct 2027)</span>
+                    </li>
+                    <li class="cert-item">
+                        <strong>Power BI for Beginners</strong> – Simplilearn & Microsoft <span class="cert-date">(May 2026)</span><br>
+                        <small style="color: var(--text-secondary);">Certificate Code: 10230734</small>
+                    </li>
+                    <li class="cert-item">
+                        <strong>Programming using Java</strong> – Infosys Springboard <span class="cert-date">(Apr 2026)</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Akash Deshmane. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
