@@ -11,16 +11,20 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-brand">AD</a>
-            <div class="nav-links">
-                <a href="#about">About Me</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#education">Education</a>
-                <a href="#certifications">Certifications</a>
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+    <nav class="navbar" id="navbar" style="border-bottom: 1px solid var(--border-color);">
+        <div class="nav-container" style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 1rem 2rem;">
+            <a href="#hero" class="nav-brand" style="display: flex; align-items: center; gap: 0.5rem; border: 1px solid var(--border-color); padding: 0.4rem 0.75rem; border-radius: 4px; font-weight: bold; color: var(--text-primary); text-decoration: none;">
+                <span style="color: var(--text-secondary);">&lt;/&gt;</span> Akash
+            </a>
+            
+            <div class="nav-links" style="display: flex; gap: 1.5rem; font-size: 0.9rem; align-items: center;">
+                <a href="#hero" style="color: var(--text-primary); text-decoration: none;">Home</a>
+                <a href="#about" style="color: var(--text-secondary); text-decoration: none;">About</a>
+                <a href="#education" style="color: var(--text-secondary); text-decoration: none;">Education</a>
+                <a href="#skills" style="color: var(--text-secondary); text-decoration: none;">Skills</a>
+                <a href="#projects" style="color: var(--text-secondary); text-decoration: none;">Projects</a>
+                <a href="#certifications" style="color: var(--text-secondary); text-decoration: none;">Certifications</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme" style="background: none; border: none; cursor: pointer; color: var(--text-secondary); margin-left: 1rem;">
                     <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
                     <svg id="sun-icon" style="display:none;" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
                 </button>
@@ -29,38 +33,51 @@
     </nav>
 
     <main>
-        <section id="hero" class="section hero">
-            <div class="container hero-container" style="display: flex; justify-content: space-between; align-items: center; gap: 2rem; flex-wrap: wrap-reverse;">
-                <div class="hero-content fade-in-up" style="flex: 1; min-width: 300px;">
-                    <h1 class="hero-title" style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.75rem;">
-                        Hi, I'm Akash 
-                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--theme-yellow)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M2 12h.01M6 12a4 4 0 0 1 4-4h.01M14 12a4 4 0 0 0-4-4M18 12a4 4 0 0 1 4-4M6 16a4 4 0 0 0 4 4M14 16a4 4 0 0 1-4 4M18 16a4 4 0 0 0 4 4M2 16h.01"></path></svg>
-                    </h1>
-                    <p class="hero-subtitle" style="max-width: 600px; line-height: 1.6; margin-bottom: 1.5rem;">
-                        Computer Science student at Kolhapur Institute of Technology with a passion for web development. I love building innovative solutions using modern technologies.
+        <section id="hero" class="section hero" style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 85vh; position: relative; overflow: hidden; padding-top: 6rem;">
+            <!-- Spotlight Background (Subtle) -->
+            <div style="position: absolute; top: -10%; left: 50%; transform: translateX(-50%); width: 1000px; height: 600px; background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, rgba(0,0,0,0) 60%); z-index: -1; pointer-events: none;"></div>
+
+            <div class="container hero-container" style="display: flex; flex-direction: column; align-items: center; gap: 2rem;">
+                <div class="hero-content fade-in-up" style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%;">
+                    <h1 class="hero-title" style="font-size: clamp(3rem, 8vw, 5.5rem); font-weight: 800; line-height: 1.1; margin-bottom: 0.5rem; letter-spacing: -2px; color: var(--text-primary);">Akash Deshmane</h1>
+                    <h2 style="font-size: clamp(1.8rem, 5vw, 3.5rem); font-weight: 700; color: var(--text-primary); margin-bottom: 2rem; letter-spacing: -1px;">I build scalable software systems.</h2>
+                    
+                    <p class="hero-subtitle" style="max-width: 700px; font-size: 1.15rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 2.5rem;">
+                        MERN Full Stack Developer specializing in React, Node.js, secure REST APIs, and production-ready web applications.
                     </p>
-                    <div class="contact-links" style="display: flex; gap: 1.25rem; flex-wrap: wrap; margin-top: 1rem;">
-                        <a href="mailto:akashdeshmane447@gmail.com" class="contact-link" title="Email" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); transition: color 0.3s; display: flex; align-items: center; gap: 0.5rem; text-decoration: none; font-size: 0.95rem;">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                            akashdeshmane447@gmail.com
+                    
+                    <div style="display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; justify-content: center;">
+                        <a href="mailto:akashdeshmane447@gmail.com" style="display: flex; align-items: center; gap: 0.5rem; background-color: var(--text-primary); color: var(--bg-color); padding: 0.75rem 1.5rem; border-radius: 24px; font-weight: 600; text-decoration: none; transition: transform 0.2s;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            Contact Me
                         </a>
-                        <a href="tel:+918857017280" class="contact-link" title="Phone" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); transition: color 0.3s; display: flex; align-items: center; gap: 0.5rem; text-decoration: none; font-size: 0.95rem;">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                            +91 8857017280
-                        </a>
-                        <a href="https://github.com/Akash-Deshmane" class="contact-link" title="GitHub" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); transition: color 0.3s; display: flex; align-items: center; gap: 0.5rem; text-decoration: none; font-size: 0.95rem;">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                            Akash-Deshmane
-                        </a>
-                        <a href="https://linkedin.com/in/akash-deshmane-06796a31b" class="contact-link" title="LinkedIn" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); transition: color 0.3s; display: flex; align-items: center; gap: 0.5rem; text-decoration: none; font-size: 0.95rem;">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                            akash-deshmane-06796a31b
+                        <a href="#about" style="display: flex; align-items: center; gap: 0.5rem; background-color: var(--surface-color); color: var(--text-primary); padding: 0.75rem 1.5rem; border-radius: 24px; font-weight: 600; text-decoration: none; border: 1px solid var(--border-color); transition: transform 0.2s;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                            About Me
                         </a>
                     </div>
-                </div>
-                <div class="hero-image fade-in-up" style="flex-shrink: 0;">
-                    <div style="width: 180px; height: 180px; border-radius: 50%; border: 3px solid var(--border-color); background-color: var(--surface-color); display: flex; align-items: center; justify-content: center; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.2);">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    
+                    <div style="color: var(--text-secondary); font-size: 0.95rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 5rem;">
+                        <span style="font-size: 0.8rem;">▲</span> ~ akashdeshmane447@gmail.com
+                    </div>
+
+                    <!-- Stats Row -->
+                    <div style="display: flex; gap: 4rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem;">
+                        <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                            <a href="https://github.com/Akash-Deshmane" target="_blank" style="color: var(--text-secondary);"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+                            <div style="font-size: 1.25rem; font-weight: 700; color: var(--text-primary); margin-top: 0.25rem;">10+</div>
+                            <div style="font-size: 0.85rem; color: var(--text-secondary);">GitHub Projects</div>
+                        </div>
+                        <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                            <a href="https://linkedin.com/in/akash-deshmane-06796a31b" target="_blank" style="color: var(--text-secondary);"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                            <div style="font-size: 1.25rem; font-weight: 700; color: var(--text-primary); margin-top: 0.25rem;">500+</div>
+                            <div style="font-size: 0.85rem; color: var(--text-secondary);">Connections</div>
+                        </div>
+                        <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                            <a href="tel:+918857017280" style="color: var(--text-secondary);"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a>
+                            <div style="font-size: 1.25rem; font-weight: 700; color: var(--text-primary); margin-top: 0.25rem;">24x7</div>
+                            <div style="font-size: 0.85rem; color: var(--text-secondary);">Call Me</div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -336,9 +353,68 @@
         </section>
     </main>
 
-    <footer class="footer">
+    <footer class="footer" style="border-top: 1px solid var(--border-color); padding: 4rem 0 2rem 0; margin-top: 4rem;">
         <div class="container">
-            <p>&copy; 2026 Akash Deshmane. All rights reserved.</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 3rem; margin-bottom: 3rem;">
+                <!-- Brand -->
+                <div>
+                    <h3 style="display: flex; align-items: center; gap: 0.5rem; font-size: 1.25rem; margin-bottom: 1rem; color: var(--text-primary);">
+                        <span style="color: var(--text-secondary);">&lt;/&gt;</span> Akash Deshmane
+                    </h3>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5; max-width: 250px;">
+                        MERN Full Stack Developer based in Kolhapur, MH, India.
+                    </p>
+                </div>
+                
+                <!-- Contact -->
+                <div>
+                    <h4 style="font-size: 1rem; margin-bottom: 1rem; color: var(--text-primary);">Contact</h4>
+                    <div style="display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.9rem; color: var(--text-secondary);">
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <a href="mailto:akashdeshmane447@gmail.com" style="color: inherit; text-decoration: none;">akashdeshmane447@gmail.com</a>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <a href="tel:+918857017280" style="color: inherit; text-decoration: none;">+91 8857017280</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 style="font-size: 1rem; margin-bottom: 1rem; color: var(--text-primary);">Quick Links</h4>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; font-size: 0.9rem;">
+                        <a href="#hero" style="color: var(--text-secondary); text-decoration: none;">Home</a>
+                        <a href="#about" style="color: var(--text-secondary); text-decoration: none;">About</a>
+                        <a href="#education" style="color: var(--text-secondary); text-decoration: none;">Education</a>
+                        <a href="#skills" style="color: var(--text-secondary); text-decoration: none;">Skills</a>
+                        <a href="#projects" style="color: var(--text-secondary); text-decoration: none;">Projects</a>
+                        <a href="#certifications" style="color: var(--text-secondary); text-decoration: none;">Certifications</a>
+                    </div>
+                </div>
+
+                <!-- Social -->
+                <div>
+                    <h4 style="font-size: 1rem; margin-bottom: 1rem; color: var(--text-primary);">Social</h4>
+                    <div style="display: flex; gap: 1rem;">
+                        <a href="https://github.com/Akash-Deshmane" target="_blank" style="color: var(--text-secondary); transition: color 0.3s;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                        <a href="https://linkedin.com/in/akash-deshmane-06796a31b" target="_blank" style="color: var(--text-secondary); transition: color 0.3s;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="mailto:akashdeshmane447@gmail.com" style="color: var(--text-secondary); transition: color 0.3s;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="border-top: 1px solid var(--border-color); padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; color: var(--text-secondary);">
+                <p>&copy; 2026 Akash Deshmane. All rights reserved.</p>
+                <p>▲ Akash's Portfolio</p>
+            </div>
         </div>
     </footer>
 
