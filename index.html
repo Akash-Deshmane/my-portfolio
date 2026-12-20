@@ -313,8 +313,12 @@
                     <!-- TechNexus -->
                     <div class="project-card">
                         <div class="project-header">
-                            <h3 class="project-title">TechNexus <span class="project-subtitle">– AI-Assisted Tech Publishing Platform</span></h3>
+                            <h3 class="project-title">TechNexus <span class="project-subtitle">– Full-Stack Publishing &amp; Community Discussion Platform</span></h3>
                             <div class="project-links">
+                                <a href="https://tech-nexus-rho.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link-btn primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                    Live Demo
+                                </a>
                                 <a href="https://github.com/Akash-Deshmane/TechNexus" target="_blank" rel="noopener noreferrer" class="project-link-btn">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                                     GitHub
@@ -322,12 +326,12 @@
                             </div>
                         </div>
                         <ul class="project-details">
-                            <li>Architected an MVC publishing platform on <strong>Vercel Serverless Functions</strong> featuring custom URL rewrites, pooled <strong>MongoDB</strong> connections, and server-side <strong>EJS</strong> rendering.</li>
-                            <li>Integrated the <strong>Hugging Face BART (bart-large-cnn)</strong> API to generate abstractive summaries for long-form technical articles, reducing reader assessment time by <strong>50%</strong>.</li>
-                            <li>Modeled hierarchical <strong>Mongoose</strong> schemas for nested comment threads and category filtering, secured with <strong>HTTP-only JWT cookies</strong>, <strong>bcrypt</strong> hashing, and a <strong>Multer</strong> multipart upload pipeline.</li>
+                            <li>Architected a full-stack <strong>MVC</strong> publishing and discussion platform deployed on <strong>Vercel Serverless Functions</strong>, featuring cached <strong>MongoDB/Mongoose</strong> connections, server-side <strong>EJS</strong> rendering, <strong>Bootstrap 5.3</strong>, and persisted Light/Dark themes with <strong>Inter</strong> typography.</li>
+                            <li>Built community workflows across <strong>17 categories</strong> including <strong>nested comment/reply threads</strong>, save &amp; repost toggles, live discussion previews, and a 4-tab <strong>Profile Hub</strong> (My Posts, Saved Posts, Reposted, My Comments) with inline edit/delete controls and public guest reading.</li>
+                            <li>Implemented <strong>httpOnly JWT cookie</strong> authentication (sameSite: lax), <strong>HMAC-SHA256</strong> salted password hashing (Node.js crypto), ownership-checked CRUD routes with safe redirects, <strong>Multer</strong> uploads with serverless temp-directory fallback, and optional <strong>Hugging Face BART (facebook/bart-large-cnn)</strong> AI post summarization.</li>
                         </ul>
                         <div class="project-tech">
-                            <strong>Tech Stack:</strong> Node.js, Express.js, MongoDB, Mongoose, EJS, Hugging Face API, JWT, bcrypt, Multer, Bootstrap, Vercel
+                            <strong>Tech Stack:</strong> Node.js, Express.js, MongoDB, Mongoose, EJS, Bootstrap 5.3, JWT, Crypto (HMAC-SHA256), Multer, Axios, Hugging Face API, Vercel
                         </div>
                     </div>
                 </div>
