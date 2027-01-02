@@ -361,6 +361,27 @@
                             <strong>Tech Stack:</strong> Python (pandas, NumPy), DuckDB SQL, Power BI (DAX, Star Schema), Streamlit, Plotly, GitHub Actions CI, Olist Dataset
                         </div>
                     </div>
+
+                    <!-- Marketing Incrementality & Budget Optimization Platform -->
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3 class="project-title">Marketing Incrementality &amp; Budget Optimization Platform <span class="project-subtitle">– Causal Inference &amp; Uplift Modeling (13.98M Rows)</span></h3>
+                            <div class="project-links">
+                                <a href="https://github.com/Akash-Deshmane/marketing-incrementality-platform" target="_blank" rel="noopener noreferrer" class="project-link-btn primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                        <ul class="project-details">
+                            <li>Built a scalable <strong>DuckDB</strong> &amp; <strong>ZSTD Parquet</strong> ETL pipeline over <strong>13.98M Criteo Uplift v2.1</strong> randomized ad impressions (<strong>297 MB → 122.8 MB</strong> in 88.9s), validating experiment integrity via <strong>SRM (p = 0.9989, 85/15 split)</strong>, <strong>12/12 features |SMD| &lt; 0.05</strong>, propensity balance AUC (<strong>0.5057</strong>), and prospective MDE (<strong>0.92 bps</strong>).</li>
+                            <li>Implemented exact full-data <strong>Lin (2013) regression adjustment</strong> (HC1 robust SEs) measuring <strong>+10.02 bps conversion lift (+48.9% rel.)</strong> and <strong>+77.34 bps visit lift (-19.4% variance, +24.1% effective N)</strong>, while exposing severe auction-selection bias (<strong>3.6%</strong> exposure rate; naive lift overstated <strong>~52×</strong>).</li>
+                            <li>Benchmarked <strong>LightGBM S-, T-, and X-Learners</strong> vs. a Propensity Baseline on an untouched <strong>2.79M-row holdout</strong> (champion <strong>S-Learner</strong>: <strong>AUUC 5.31</strong>, <strong>Qini 5.86 bps/user</strong>, <strong>1.42 bps</strong> calibration MAE), powering a multi-page <strong>Streamlit</strong> &amp; <strong>Power BI</strong> budget simulator delivering <strong>$41.25K profit (+825% ROI)</strong> — <strong>3.43× higher profit</strong> than targeting everyone while cutting ad spend by <strong>90%</strong>.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <strong>Tech Stack:</strong> Python (NumPy, SciPy, Pandas), DuckDB SQL, LightGBM, Causal Inference, Streamlit, Plotly, Power BI (DAX), GitHub Actions CI, Criteo Uplift Dataset
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
